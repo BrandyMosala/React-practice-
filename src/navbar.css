@@ -1,0 +1,27 @@
+.navbar{
+    background-color: blueviolet;
+    padding: 1rem;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap:1rem;
+    margin: 0;
+    padding: 0;
+
+}
+
+.navbar li{
+    display: inline;
+}
+
+.navbar a{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar :hover{
+    color: yellow;
+}
